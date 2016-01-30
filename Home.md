@@ -1,15 +1,15 @@
 Pro Tips
 =============
-自己用的编辑器没有Codelf插件请看参考以下方案:
+####自己用的编辑器没有Codelf插件请看参考以下方案:
   * [Atom编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-atom)
   * [Sublime Text编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-sublime-text)
   * [安装Codelf Chrome App，独立使用 Codelf](https://chrome.google.com/webstore/detail/codelf-best-github-stars/jnmjaglhmmcplekpfnblniiammmdpaan)
   * [【教程】添加 Codelf 到 Chrome 搜索引擎列表实现一键搜索](https://github.com/unbug/codelf/issues/6)
   * [【教程】为firefox添加搜索引擎CODELF并实现一键搜索](https://github.com/unbug/codelf/issues/13)
 
-[编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
-
-[如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
+####详细教程
+  * [编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
+  * [如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
 
 Videos
 ===============
