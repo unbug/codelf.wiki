@@ -8,8 +8,8 @@ Pro Tips
   * [【教程】为firefox添加搜索引擎CODELF并实现一键搜索](https://github.com/unbug/codelf/issues/13)
 
 ####详细教程
-  * [编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
-  * [如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
+  * [【知乎】编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
+  * [【知乎】如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
 
 Videos
 ===============
