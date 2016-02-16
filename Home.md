@@ -1,5 +1,8 @@
 Pro Tips
 =============
+####常用快捷键
+[查看源码里通过`Tab`索引下一个匹配`Shift+Tab`索引上一个匹配](https://github.com/unbug/codelf/issues/16#issuecomment-184695019)
+
 ####自己用的编辑器没有Codelf插件请看参考以下方案:
   * [Atom编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-atom)
   * [Sublime Text编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-sublime-text)
