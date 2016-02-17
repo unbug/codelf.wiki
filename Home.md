@@ -1,3 +1,7 @@
+Readme
+==========
+[English](https://github.com/unbug/codelf)
+
 Pro Tips
 =============
 ####常用快捷键
