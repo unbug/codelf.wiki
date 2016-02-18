@@ -18,6 +18,8 @@ Pro Tips
   * [【知乎】编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
   * [【知乎】如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
 
+####[More Tips](https://github.com/unbug/codelf/issues?q=is%3Aissue+is%3Aclosed)
+
 Videos
 ===============
 [![Codelf first look](https://cloud.githubusercontent.com/assets/799578/12520673/e037c0c6-c180-11e5-8342-cb291b98dcab.png)](https://youtu.be/Uqg8HWaa-2c)
