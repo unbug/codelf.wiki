@@ -11,6 +11,7 @@ Pro Tips
   * [Atom编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-atom)
   * [Sublime Text编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-sublime-text)
   * [安装Codelf Chrome App，独立使用 Codelf](https://chrome.google.com/webstore/detail/codelf-best-github-stars/jnmjaglhmmcplekpfnblniiammmdpaan)
+  * [【教程】给 WebStorm 添加 Codelf 实现一键搜索](https://github.com/unbug/codelf/issues/24)
   * [【教程】添加 Codelf 到 Chrome 搜索引擎列表实现一键搜索](https://github.com/unbug/codelf/issues/6)
   * [【教程】为firefox添加搜索引擎CODELF并实现一键搜索](https://github.com/unbug/codelf/issues/13)
 
