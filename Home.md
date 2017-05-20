@@ -4,13 +4,14 @@ Readme
 
 Pro Tips
 =============
-####常用快捷键
+#### 常用快捷键
 [查看源码里通过`Tab`索引下一个匹配`Shift+Tab`索引上一个匹配](https://github.com/unbug/codelf/issues/16#issuecomment-184695019)
 
-####自己用的编辑器没有Codelf插件请看参考以下方案:
-  * [Atom编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-atom)
-  * [Sublime Text编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-sublime-text)
-  * [安装Codelf Chrome App，独立使用 Codelf](https://chrome.google.com/webstore/detail/codelf-best-github-stars/jnmjaglhmmcplekpfnblniiammmdpaan)
+#### 自己用的编辑器没有Codelf插件请看参考以下方案:
+  * [VS Code 编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-vs-code)
+  * [Atom 编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-atom)
+  * [Sublime Text 编辑器上安装 Codelf 插件，实现快速搜索](https://github.com/unbug/codelf#codelf-for-sublime-text)
+  * [安装 Codelf Chrome App，独立使用 Codelf](https://chrome.google.com/webstore/detail/codelf-best-github-stars/jnmjaglhmmcplekpfnblniiammmdpaan)
   * [【教程】给 WebStorm 添加 Codelf 实现一键搜索](https://github.com/unbug/codelf/issues/24)
   * [【教程】添加 Codelf 到 Chrome 搜索引擎列表实现一键搜索](https://github.com/unbug/codelf/issues/6)
   * [【教程】为 Firefox 添加搜索引擎 Codelf 并实现一键搜索](https://github.com/unbug/codelf/issues/13)
