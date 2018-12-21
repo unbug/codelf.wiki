@@ -23,7 +23,7 @@ Pro Tips
   * [如何同步分组](https://github.com/unbug/codelf/issues/33)
 
 #### Q&A
-[【Q&A】为什么中文无法搜索？](https://github.com/unbug/codelf/issues/58)
+ - [【Q&A】为什么中文无法搜索？](https://github.com/unbug/codelf/issues/58)
 
 [More Tips...](https://github.com/unbug/codelf/issues?q=is%3Aissue+is%3Aclosed)
 
