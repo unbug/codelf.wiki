@@ -19,6 +19,7 @@ Pro Tips
   * ~~[【教程】为 Firefox 添加搜索引擎 Codelf 并实现一键搜索](https://github.com/unbug/codelf/issues/13) (Firefox Quantum 已失效)~~
 
 #### 详细教程
+  * [【教程】5分钟给你喜爱的编辑器开发 CODELF 插件](https://github.com/unbug/codelf/issues/66)
   * [【知乎】编程的时候 命名 方法或变量 词穷了怎么办？](https://www.zhihu.com/question/27097399/answer/78619944)
   * [【知乎】如何管理Github上关注的项目？](https://www.zhihu.com/question/20799765/answer/83036091)
   * [如何同步分组](https://github.com/unbug/codelf/issues/33)
