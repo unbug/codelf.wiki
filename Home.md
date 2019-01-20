@@ -16,6 +16,7 @@ Pro Tips
   * [【教程】添加 Codelf 到 Chrome 搜索引擎列表实现一键搜索](https://github.com/unbug/codelf/issues/6)
   * [【教程】添加 Codelf 到 Firefox Quantum 搜索引擎列表实现一键搜索](https://github.com/unbug/codelf/issues/54)
   * [【教程】添加 Codelf 到 Mac 效率神器 Alfred 实现一键搜索](https://github.com/unbug/codelf/issues/63)
+  * [【教程】添加 Codelf 到 Windows 的文件名定位/搜索辅助软件 Listary 实现一键搜索](https://github.com/unbug/codelf/issues/68) 
   * ~~[【教程】为 Firefox 添加搜索引擎 Codelf 并实现一键搜索](https://github.com/unbug/codelf/issues/13) (Firefox Quantum 已失效)~~
 
 #### 详细教程
